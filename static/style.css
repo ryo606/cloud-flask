@@ -1,0 +1,108 @@
+/* タスク管理アプリのカスタムスタイル */
+
+body {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+}
+
+/* 完了したタスクのスタイル */
+.task-completed {
+    background-color: #e8f5e9;
+    opacity: 0.85;
+}
+
+.task-completed h5 {
+    color: #666;
+}
+
+/* カードのシャドウ効果 */
+.card {
+    border: none;
+    margin-bottom: 1rem;
+}
+
+/* リストアイテムのホバー効果 */
+.list-group-item {
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.list-group-item:hover {
+    border-left-color: #0d6efd;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ボタングループのスタイリング */
+.btn-group .btn {
+    margin-left: 2px;
+}
+
+/* モーダルのスタイリング */
+.modal-header {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+/* ナビゲーションバー */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* フッター */
+footer {
+    padding: 1rem 0;
+}
+
+/* レスポンシブ調整 */
+@media (max-width: 768px) {
+    .btn-group {
+        flex-direction: column;
+    }
+
+    .btn-group .btn {
+        margin-left: 0;
+        margin-top: 2px;
+    }
+}
+
+/* アニメーション */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.list-group-item {
+    animation: fadeIn 0.3s ease-in;
+}
+
+/* フォーカス時のスタイル */
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* アラートのスタイル */
+.alert {
+    border-left: 4px solid;
+}
+
+.alert-info {
+    border-left-color: #0dcaf0;
+}
